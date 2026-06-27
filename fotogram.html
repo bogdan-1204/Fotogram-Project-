@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotogram</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+
+</head>
+<style>
+    body {
+        margin: 0;
+    }
+
+    .logo {
+        height: 43px;
+        width: 43px;
+
+    }
+
+    .header {
+        display: flex;
+        align-items: center;
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 900;
+        font-size: 32px;
+        background-color: #09212A;
+        color: white;
+        padding-left: 140px;
+        padding-bottom: 20px;
+        padding-top: 20px;
+
+    }
+
+    .main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background-color: #06171E;
+        font-family: "Nunito Sans", sans-serif;
+        font-weight: 900;
+        font-size: 32px;
+        color: white;
+        height: 100vh;
+
+    }
+
+    .mainImg {
+        height: 150px;
+        width: 150px;
+        border-radius: 16px;
+        border: 2px solid #124658;
+        margin-bottom: 50px;
+    }
+
+    .mainImgPosition {
+        padding-left: 80px;
+    }
+
+    h1 {
+        font-size: 56px;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-bottom: 60px;
+    }
+
+    .footer img {
+        height: 50px;
+        width: 50px;
+        padding-left: 50%;
+        padding-bottom: 20px;
+        padding-top: 20px;
+    }
+
+    .footer {
+        background-color: #09212A;
+    }
+
+    .firstBergButton {
+        background: none;
+        border: none;
+        padding: 0;
+    }
+
+    .Berg1 {
+        background-color: #124658;
+        border-radius: 30px;
+        border-color: #124658;
+        color: white;
+        outline: none;
+
+    }
+
+    .Berg1Img {
+        height: 374, 71px;
+        width: 560px;
+        border: 2px solid #124658;
+        margin-bottom: 50px;
+    }
+
+    .Berg1Div {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        background: none;
+        border: none;
+        padding: 0;
+        color: white;
+        padding-top: 10px;
+        padding-bottom: 40px;
+    }
+
+    .xImg {
+        width: 30px;
+        height: 30px;
+        margin: 0;
+    }
+
+    .dialogSpan {
+        font-size: 30px;
+    }
+
+    .Berg1 div button {
+        background: none;
+        border: none;
+        padding: 0;
+        outline: none;
+    }
+
+    .footerButtons {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footerButtons img {
+        height: 50px;
+        width: 50px;
+        background-color: rgba(234, 102, 87, 0.2);
+        border-radius: 50%;
+
+
+    }
+
+    .dialogFooterSpan {
+        font-size: 15px;
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+
+    @media (max-width: 800px) {
+        h1 {
+            font-size: 40px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        h1 {
+            font-size: 25px;
+        }
+
+        .header {
+            font-size: 20px;
+        }
+
+        .mainImg {
+            height: 120px;
+            width: 120px;
+        }
+    }
+
+    @media (max-width: 700px) {
+        .Berg1Img {
+            width: 400px;
+
+        }
+
+        .dialogSpan {
+            font-size: 20px;
+        }
+
+        .xImg {
+            width: 15px;
+            height: 15px;
+        }
+
+        .footerButtons img {
+            height: 30px;
+            width: 30px;
+        }
+
+        .dialogFooterSpan {
+            font-size: 10px;
+        }
+    }
+
+    @media (max-width: 500px) {
+        .Berg1Img {
+            width: 280px;
+
+        }
+
+        .dialogSpan {
+            font-size: 13px;
+        }
+
+        .xImg {
+            width: 10px;
+            height: 10px;
+        }
+
+        .footerButtons img {
+            height: 18px;
+            width: 18px;
+        }
+
+        .dialogFooterSpan {
+            font-size: 8px;
+        }
+
+        .mainImg {
+            height: 90px;
+            width: 90px;
+        }
+    }
+</style>
+
+<body>
+    <header>
+        <div class="header">
+            <img class="logo" src="./fotogram.img/logo.jpg" alt="">
+            <span>Fotogram</span>
+        </div>
+    </header>
+    <main>
+        <div class="main">
+            <h1>Your personal photo album</h1>
+            <div class="mainImgPosition">
+                <button onclick="openDialog(1)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg1.jpg" alt="">
+                </button>
+                <button onclick="openDialog(2)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg2.jpg" alt="">
+                </button>
+                <button onclick="openDialog(3)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg3.jpg" alt="">
+                </button>
+                <button onclick="openDialog(4)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg4.jpg" alt="">
+                </button>
+                <button onclick="openDialog(5)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg5.jpg" alt="">
+                </button>
+                <button onclick="openDialog(6)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg6.jpg" alt="">
+                </button>
+                <button onclick="openDialog(7)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg7.jpg" alt="">
+                </button>
+                <button onclick="openDialog(8)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg8.jpg" alt="">
+                </button>
+                <button onclick="openDialog(9)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg9.jpg" alt="">
+                </button>
+                <button onclick="openDialog(10)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg10.jpg" alt="">
+                </button>
+                <button onclick="openDialog(11)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg11.jpg" alt="">
+                </button>
+                <button onclick="openDialog(12)" class="firstBergButton">
+                    <img class="mainImg" src="./fotogram.img/berg12.jpg" alt="">
+                </button>
+            </div>
+            <dialog class="Berg1" id="berg1">
+                <section>
+                    <div class="Berg1Div">
+                        <span class="dialogSpan">Rumänische Berge</span>
+                        <button onclick="closeDialog()" id="closeBerg1">
+                            <img class="xImg" src="./fotogram.img/x.jpg" alt="">
+                        </button>
+                    </div>
+                    <img id="dialogImg" class="Berg1Img" src="./fotogram.img/berg1.jpg" alt="">
+                </section>
+                <footer>
+                    <div class="footerButtons">
+                        <button onclick="previousImage()">
+                            <img src="./fotogram.img/pfeilLinks.jpg" alt="">
+                        </button>
+
+                        <span id="imageCounter" class="dialogFooterSpan">1/12</span>
+
+                        <button onclick="nextImage()">
+                            <img src="./fotogram.img/pfeilRechts.jpg" alt="">
+                        </button>
+                    </div>
+                </footer>
+            </dialog>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <img src="./fotogram.img/logo.jpg" alt="">
+    </footer>
+
+    <script>
+        const dialogRef = document.getElementById("berg1");
+        const dialogImg = document.getElementById("dialogImg");
+        const imageCounter = document.getElementById("imageCounter");
+
+        let currentImage = 1;
+        const totalImages = 12;
+
+        function openDialog(number) {
+            currentImage = number;
+            updateDialogImage();
+            dialogRef.showModal();
+        }
+
+        function updateDialogImage() {
+            dialogImg.src = `./fotogram.img/berg${currentImage}.jpg`;
+            imageCounter.innerHTML = `${currentImage}/${totalImages}`;
+        }
+
+        function nextImage() {
+            currentImage++;
+
+            if (currentImage > totalImages) {
+                currentImage = 1;
+            }
+
+            updateDialogImage();
+        }
+
+        function previousImage() {
+            currentImage--;
+
+            if (currentImage < 1) {
+                currentImage = totalImages;
+            }
+
+            updateDialogImage();
+        }
+
+        function closeDialog() {
+            dialogRef.close();
+        }
+
+        dialogRef.addEventListener("click", (event) => {
+            const rect = dialogRef.getBoundingClientRect();
+
+            const isInDialog =
+                event.clientX >= rect.left &&
+                event.clientX <= rect.right &&
+                event.clientY >= rect.top &&
+                event.clientY <= rect.bottom;
+
+            if (!isInDialog) {
+                dialogRef.close();
+            }
+        });
+    </script>
+</body>
+
+</html>
